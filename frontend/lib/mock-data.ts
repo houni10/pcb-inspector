@@ -1,0 +1,37 @@
+export const mockData = {
+  allInspections: [
+    {
+      id: "PCB001",
+      timestamp: "2024-01-15 14:30:25",
+      components: "Résistance, Condensateur",
+      defects: "Aucun",
+      status: "Conforme",
+      processingTime: 2.3,
+      confidence: 95,
+      operator: "Marie Dubois",
+      station: "Vision1",
+    },
+    {
+      id: "PCB002",
+      timestamp: "2024-01-15 14:31:12",
+      components: "Microprocesseur, RAM",
+      defects: "Court-circuit",
+      status: "Non Conforme",
+      processingTime: 3.1,
+      confidence: 87,
+      operator: "Jean Martin",
+      station: "Vision2",
+    },
+    {
+      id: "PCB003",
+      timestamp: "2024-01-15 14:32:05",
+      components: "LED, Résistance",
+      defects: "Composant manquant",
+      status: "Non Conforme",
+      processingTime: 2.8,
+      confidence: 92,
+      operator: "Sophie Laurent",
+      station: "Microscope",
+    },
+  ],
+}
